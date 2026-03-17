@@ -87,22 +87,21 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>FRONTEND</h3>
-              <h4>Building Interactive UIs</h4>
+              <h3>TECHNICAL SKILLS</h3>
+              <h4>Core Programming & Tools</h4>
               <p>
-                Crafting performant, responsive interfaces with modern frameworks.
-                From SPAs to micro-frontends, I deliver pixel-perfect experiences.
+                Strong foundation in algorithms and software development. Comfortable with object-oriented programming, databases, and core web tech.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Angular</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">Material UI</div>
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
+                <div className="what-tags">Java</div>
+                <div className="what-tags">HTML</div>
+                <div className="what-tags">CSS</div>
+                <div className="what-tags">VS Code</div>
+                <div className="what-tags">IntelliJ IDEA</div>
+                <div className="what-tags">AWS</div>
+                <div className="what-tags">Data Structures</div>
+                <div className="what-tags">Algorithms</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,22 +125,21 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h3>ACHIEVEMENTS & HOBBIES</h3>
+              <h4>Problem Solving Enthusiasm</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                Solved 80+ questions on LeetCode. Passionate about learning, creative video editing, and organizing events effectively.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Interests & Productivity</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">NestJS</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">REST APIs</div>
-                <div className="what-tags">Microservices</div>
-                <div className="what-tags">Python</div>
+                <div className="what-tags">LeetCode</div>
+                <div className="what-tags">Canva</div>
+                <div className="what-tags">Capcut</div>
+                <div className="what-tags">DaVinci Resolve</div>
+                <div className="what-tags">Video Editing</div>
+                <div className="what-tags">Reading Books</div>
+                <div className="what-tags">Strategy Games</div>
+                <div className="what-tags">Event Management</div>
               </div>
               <div className="what-arrow"></div>
             </div>
